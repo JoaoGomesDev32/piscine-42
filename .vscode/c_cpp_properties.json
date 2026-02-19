@@ -1,0 +1,32 @@
+{
+    "configurations": [
+        {
+            "name": "Win32",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "{",
+                "  \"configurations\": [",
+                "    {",
+                "      \"name\": \"Win32\",",
+                "      \"includePath\": [",
+                "        \"${workspaceFolder}/**\",",
+                "        \"C:/MinGW/include\",          // ou o caminho da sua ferramenta",
+                "        \"C:/MinGW/lib/gcc/mingw32/10.2.0/include/**\"",
+                "      ],",
+                "      \"compilerPath\": \"C:/MinGW/bin/gcc.exe\",",
+                "      \"cStandard\": \"c11\",",
+                "      \"intelliSenseMode\": \"gcc-x64\"",
+                "    }",
+                "  ],",
+                "  \"version\": 4",
+                "}"
+            ],
+            "defines": [
+                "_DEBUG",
+                "UNICODE",
+                "_UNICODE"
+            ]
+        }
+    ],
+    "version": 4
+}
